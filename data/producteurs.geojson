@@ -54,26 +54,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.651076,
-          43.929643
-        ]
-      },
-      "properties": {
-        "name": "Domaine de Montravel",
-        "description": "Découvrez nos abricots locaux et nos produits issus de notre production.\n\nOuvert à partir de 18h30\ndomaine.montravel@gmail.com",
-        "Adresse": "Place de l'église 30390 Domazan",
-        "nom": "Domaine de Montravel",
-        "liens": "www.domaine-montravel.fr",
-        "categorie": "Légumes et fruits",
-        "icone": "fruits_legumes",
-        "photo": "https://i1.wp.com/domaine-montravel.fr/wp-content/uploads/2023/06/unnamed.jpg?strip=info&w=800&ssl=1"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.570559,
           43.944422
         ]
