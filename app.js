@@ -72,14 +72,15 @@ const riverLayer = L.layerGroup();
 let roadsOn = false;
 let waterwaysOn = false;
 
-// Pont du Gard : repère patrimonial discret, sans étiquette permanente.
+// Pont du Gard : aqueduc beige dans un repère blanc, sans étiquette permanente.
+// Le pictogramme PNG est stocké dans assets/icons/pont_du_gard.png.
 const pontDuGard = L.marker([43.9472222, 4.5352778], {
-  icon: L.divIcon({
-    className: 'pont-du-gard-marker',
-    html: '<span style="display:flex;align-items:center;justify-content:center;width:30px;height:30px;background:#fff;border:2px solid #9c2f27;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:16px;">🏛️</span>',
-    iconSize: [34, 34],
-    iconAnchor: [17, 17],
-    popupAnchor: [0, -17]
+  icon: L.icon({
+    iconUrl: 'assets/icons/pont_du_gard.png',
+    iconSize: [40, 40],
+    iconAnchor: [20, 39],
+    popupAnchor: [0, -35],
+    className: 'pont-du-gard-marker'
   }),
   title: 'Pont du Gard',
   zIndexOffset: 1200
